@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Art decoder</title>
+        <meta name="viewport" content="width=device-width" />
+        <link rel="stylesheet" href="/static/style.css" />
+    </head>
+    <body>
+        <header>
+            <a href="/" class="logo">
+                <span class="logo-icon">[ᘛ⁐̤ᕐᐷ]</span>
+                Art decoder
+            </a>
+            <nav>
+                <a href="/" class="nav-btn" aria-current="page">Home</a>
+                <a href="/about" class="nav-btn">About</a>
+            </nav>
+        </header>
+        <main>
+            <section class="intro">
+                <h1>ASCII Art Decoder</h1>
+                <p>Turn encoded text into ASCII art and back.</p>
+            </section>
+
+            <form action="/decoder" method="POST" class="workspace">
+                <section class="panel">
+                    <label for="inputText">Input</label>
+                    <textarea
+                        id="inputText"
+                        name="inputText"
+                        rows="15"
+                        placeholder="Type or paste your ASCII art here..."
+                        spellcheck="false"
+                    ></textarea>
+                </section>
+
+                <section class="panel">
+                    <label for="outputText">Output</label>
+                    
+                    <textarea 
+                        id="outputText"
+                        rows="15"
+                        placeholder="Your result will appear here..."
+                        readonly
+                        ></textarea>
+                </section>
+
+
+                <div class="actions">
+                    <button type="submit" name="mode" value="decode">DECODE</button>
+                    <button type="submit" name="mode" value="encode">ENCODE</button>
+                </div>
+            </form>           
+        </main>
+        <footer>
+            <p>&copy 2026 Nadezda Korepanova.</p>
+        </footer>
+    </body>
+</html>
+
+

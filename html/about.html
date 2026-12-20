@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <title>Art decoder</title>
+        <meta name="viewport" content="width=device-width" />
+        <link rel="stylesheet" href="/static/style.css" />
+    </head>
+    <body>
+        <header>
+            <a href="/" class="logo">
+                <span class="logo-icon">[ᘛ⁐̤ᕐᐷ]</span>
+                Art decoder
+            </a>
+            <nav>
+                <a href="/" class="nav-btn">Home</a>
+                <a href="/about" class="nav-btn" aria-current="page">About</a>
+            </nav>
+        </header>
+        <main>
+            <h2>About</h2>
+            <p>Art Decoder is a web-based tool that converts compact text into multi-line 
+                ASCII art—and compresses ASCII art back into compact text—right in your 
+                browser.
+            </p>
+
+            <p>How It Works:</p>
+            <ul>
+                <li>Decode Mode: Expands shorthand groups formatted as [<count> <string>]
+                     into full text art. For example, [5 #][5 -_]-[5 #] becomes 
+                     #####-_-_-_-_-_-#####.
+                </li>
+                <li>Encode Mode: Compresses repeated patterns in your ASCII art into 
+                    shorthand groups. For example, #####-_-_-_-_-_-##### becomes 
+                    [5 #][5 -_]-[5 #].
+                </li>
+                <li>Formatting Rules: Line breaks and regular characters stay intact. 
+                    Square brackets [ and ] are reserved for grouping and cannot be 
+                    nested or used as regular characters.
+                </li>
+            </ul>
+
+            </p>
+
+            
+        </main>
+        <footer>
+            <p>&copy 2026 Nadezda Korepanova.</p>
+        </footer>
+    </body>
+</html>
