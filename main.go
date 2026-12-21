@@ -9,10 +9,6 @@ import (
 	"web-decoder/codec"
 )
 
-// example form https://go.dev/doc/articles/wiki/
-// look to https://dev.to/andyjessop/building-a-basic-http-server-in-go-a-step-by-step-tutorial-ma4
-// as well
-// and web.deb/learn/html/overview for HTML
 type Page struct {
 	Input string
 	Output string
@@ -55,6 +51,8 @@ func modeHandler(w http.ResponseWriter, req *http.Request) {
 		output, err = codec.Decode(input)
 	case "encode":
 		output, err = codec.Encode(input)
+	case "clear":
+		http.Redirect(w, req, "/", http.StatusSeeOther)
 	default:
 		http.Error(w, "Invalid mode", http.StatusBadRequest)
 		return

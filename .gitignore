@@ -1,0 +1,8 @@
+# Ignore binary
+main
+
+# Ignore .txt files
+#*.txt
+
+# Ignore all tests files
+test*

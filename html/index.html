@@ -7,6 +7,52 @@
         <link rel="stylesheet" href="/static/style.css" />
     </head>
     <body>
+        <pre class="ascii-background" aria-hidden="true">
+                            .:'                                                                   |                     
+                  .     _.::'            +                                  .                    -o-                    
+                       (_.'                   |                                                 | |                     
+                                       +    --o-- +    .                 '                     -+-                      
+                                              |          .-.    |       |                       | +                     
+                                      *                 ( (    -o-    --o--                         *                   
+  |                               +                      `-'*   |       |                                               
+--o--                                       +                                                                           
+  |                        .                             |                                                              
+                   +                                    -o-               '                            |                
+       .                                     *           |        |                                   -+-               
+          |                       +                             --o--                         '        |       .-.      
+        - o -                |        .-.                  +      |                                           (   )     
+          |                 -+-      (   )     |                 |                                             `-'      
+                      o      |        `-'    --o--             - o -                                       o            
+                                               |            *    |                                          .-.         
+       .            .-.                   '                    .-.                                           ) )   '    
+     .     .         ) )        .                               ) )                                         '-´   o     
+       _|_          '-´                                        '-´                               o                      
+ '      |                      |                                   +                                                    
+        '                     -+-                    .     '                                                            
+                               |                                                                      +                 
+     .                     .                       '            .                                    |                ' 
+                            |                      |                           o                    -+-         ..      
+       o                  - o -     '       '    --o--                       |            '          |                  
+                            |                      |                       --o-- o         |      +                     
+                                                                             |            -+-                    .   +  
+                                                                              o        .-. |                            
+   '                                                     |                            (   )                             
+                                                        -o-                            `-'                              
+               '                           .-.           |   +        |                                                 
+ +                                        ( (                        -o-                      |         |               
+                                        .  `-'             .-.        |                      -o-       -+-              
+         .                  .-.                           (   )                               |         |               
+                      .:'  ( (                             `-'      |                                                   
+                  _.::'     `-'                .-.          o     --o--                                                 
+      .:'       .(_.'       |                   ) )                 |               *                          |        
+  _.::' .                 - o -                '-´         _|_        +          _|_              .          - o -      
+ (_.'              .        |       |                       |                     |                            |        
+                                  --o--                                     .                    '       .              
+    +               '  +            |                                                                                '  
+ + o .                                                                                                                  
+                                     +                               '            .                                     
+                                  *                                                                                     
+</pre>
         <header>
             <a href="/" class="logo">
                 <span class="logo-icon">[ᘛ⁐̤ᕐᐷ]</span>
@@ -29,7 +75,7 @@
                     <textarea
                         id="inputText"
                         name="inputText"
-                        rows="15"
+                        rows="20"
                         placeholder="Type or paste your ASCII art here..."
                         spellcheck="false"
                     ></textarea>
@@ -40,7 +86,7 @@
                     
                     <textarea 
                         id="outputText"
-                        rows="15"
+                        rows="20"
                         placeholder="Your result will appear here..."
                         readonly
                         ></textarea>
@@ -50,6 +96,7 @@
                 <div class="actions">
                     <button type="submit" name="mode" value="decode">DECODE</button>
                     <button type="submit" name="mode" value="encode">ENCODE</button>
+                    <button type="submit" name="mode" value="clear">CLEAR</button>
                 </div>
             </form>           
         </main>
