@@ -2,6 +2,7 @@ package codec
 
 import (
 	"errors"
+	"math"
 	"strconv"
 	"strings"
 )
@@ -22,6 +23,10 @@ func Decode(input string) (string, error) {
 		if err != nil {
 			return "", err
 		}
+		if len(get) > math.MaxInt-output.Len() {
+			return "", errors.New("Overflow: input overflows")
+
+		}
 		output.WriteString(get)
 	}
 	return output.String(), nil
@@ -36,9 +41,20 @@ func PrintGroup(v Part) (string, error) {
 			return "", err
 		}
 
-		for i := 0; i < nbr; i++ {
-			output.WriteString(pattern)
+		if nbr > 30000 {
+			return "", errors.New("<count> is too big")
 		}
+
+		if nbr == 0 || len(pattern) == 0 {
+			return "", nil
+		}
+		//for i := 0; i < nbr; i++ {
+		if len(pattern) > math.MaxInt/nbr {
+			return "", errors.New("Overflow: <count>  is too big for given <pattern>")
+		}
+
+		return strings.Repeat(pattern, nbr), nil
+
 	} else {
 		output.WriteString(v.Value)
 	}
